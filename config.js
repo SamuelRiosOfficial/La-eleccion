@@ -1,6 +1,5 @@
-// Copia este archivo como referencia y agrega los datos públicos de tu proyecto Supabase.
-// Solo usa la clave publishable/anon. NUNCA coloques service_role ni una secret key aquí.
+// Clave publishable: es pública y está limitada por las políticas RLS de la tabla thanks.
 window.LA_ELECCION_CONFIG = {
-  url: "",
-  anonKey: ""
+  url: "https://kjfbrsuidmgnciwtmuky.supabase.co",
+  anonKey: "sb_publishable_uwZvuxvgjDECAYdPj722Sw_p6Fc1lY"
 };
