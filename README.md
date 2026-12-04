@@ -24,3 +24,6 @@ El workflow de GitHub Pages está incluido en `.github/workflows/deploy.yml`. En
 
 ## Prueba
 Abre `index.html` en un servidor web local o mediante GitHub Pages. La importación de Supabase requiere conexión a Internet; el modo local conserva las notas en localStorage.
+
+
+Última activación de publicación: GitHub Pages mediante GitHub Actions.
