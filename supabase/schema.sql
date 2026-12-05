@@ -37,5 +37,11 @@ begin
   end if;
 end $$;
 
+-- Índice para cargar los agradecimientos más recientes en orden estable.
+create index if not exists thanks_created_at_id_desc_idx
+  on public.thanks (created_at desc, id desc);
+
+-- El muro muestra hasta 300 agradecimientos recientes por dispositivo.
+-- La tabla no limita el total de filas; puede seguir creciendo sin perder publicaciones.
 -- Nota: verifica que public esté expuesto en Data API settings del proyecto.
 -- RLS controla las filas; los GRANT anteriores habilitan los permisos SQL necesarios.
