@@ -27,3 +27,5 @@ Abre `index.html` en un servidor web local o mediante GitHub Pages. La importaci
 
 
 Última activación de publicación: GitHub Pages mediante GitHub Actions.
+
+Fondo cinematográfico de la pantalla inicial: `assets/la-eleccion-fondo.webp`.
